@@ -4,7 +4,7 @@ const testimonials = [
   {
     quote:
       "YAPAYAZILIM'in gerçek zamanlı kod önerileri, her satır kodunuzu yazarken kıdemli bir mühendisin incelemesi gibi hissettiriyor. Önerilerinin doğruluğu genel kod kalitemizi artırdı ve inceleme süresini azalttı.",
-    name: "Ayşe Demir",
+    name: "Aaliyah Johnson",
     company: "Bilişim A.Ş.",
     avatar: "/images/avatars/annette-black.png",
     type: "large-teal",
@@ -12,7 +12,7 @@ const testimonials = [
   {
     quote:
       "YAPAYAZILIM'i sistemimize entegre etmek sorunsuzdu ve MCP sunucu bağlantıları bize günlerce yapılandırma işi kazandırdı",
-    name: "Mehmet Kaya",
+    name: "Chantel Moore",
     company: "Restoran Zinciri",
     avatar: "/images/avatars/dianne-russell.png",
     type: "small-dark",

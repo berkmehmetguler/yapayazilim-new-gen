@@ -128,7 +128,7 @@ export function ContactSection() {
                 <div>
                   <h4 className="font-semibold text-foreground mb-1">Telefon</h4>
                   <p className="text-muted-foreground">+90 (212) 555 0123</p>
-                  <p className="text-muted-foreground">+90 (532) 555 0123</p>
+                  <a className="text-muted-foreground">+90 (535) 924 5262</a>
                 </div>
               </div>
               
